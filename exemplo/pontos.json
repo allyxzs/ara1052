@@ -1,0 +1,35 @@
+{
+  "origin": {
+    "x_km": 0.5,
+    "y_km": -0.5
+  },
+  "points": [
+    {
+      "name": "Harbor Recycling",
+      "neighborhood": "Harbor",
+      "type": "recycling",
+      "x_km": 2.0,
+      "y_km": -1.5,
+      "capacity_t": 30,
+      "used_t": 18
+    },
+    {
+      "name": "Hill Compost",
+      "neighborhood": "Hillcrest",
+      "type": "compost",
+      "x_km": -1.8,
+      "y_km": 2.2,
+      "capacity_t": 15,
+      "used_t": 4
+    },
+    {
+      "name": "Depot Hazardous",
+      "neighborhood": "Depot",
+      "type": "hazardous",
+      "x_km": 3.5,
+      "y_km": 3.0,
+      "capacity_t": 8,
+      "used_t": 3
+    }
+  ]
+}
